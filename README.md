@@ -575,3 +575,4 @@ This project is provided for educational and research purposes.
 **Status**: Production Ready
 "# Preprocessing-Technique" 
 "# Facial-Recognition-with-Streamlit" 
+"# Multi-Angle-Facial-Verification-System-Python" 
